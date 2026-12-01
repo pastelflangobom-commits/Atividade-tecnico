@@ -1,0 +1,38 @@
+COMO LIGAR O SMARTSTOCK DE NOVO
+
+1. Ligue o MySQL no XAMPP
+   Abra o XAMPP Control Panel e clique em Start no MySQL
+   (e no Apache, se quiser ver o phpMyAdmin).
+
+2. Abra a pasta no VS Code
+   Arquivo > Abrir Pasta e escolha:
+   C:\Users\usrlabecon\Downloads\smartstock-xampp\smartstock-xampp
+
+3. Abra o terminal (Ctrl + ') e digite, um por vez:
+   pip install
+   cd backend
+   npm run dev
+
+Quando aparecer "SmartStock rodando em http://localhost:3000",
+acesse http://localhost:3000 no navegador.
+
+Login: lazaro@empresa.com
+Senha: smartstock123
+
+Swagger: http://localhost:3000/api-docs
+phpMyAdmin: http://localhost/phpmyadmin
+
+NAO PRECISA REPETIR:
+- npm install (so na primeira vez)
+- copy .env.example .env (o .env ja existe)
+- npm run db:setup (pode apagar os dados cadastrados)
+
+PARA DESLIGAR:
+Ctrl + C no terminal do servidor (se perguntar, digite S e Enter).
+
+SE DER ERRO:
+- ECONNREFUSED: o MySQL nao esta ligado no XAMPP.
+- EADDRINUSE: ja tem um servidor rodando em outro terminal.
+  Feche o outro terminal ou use Ctrl + C nele.
+- cd backend nao encontra o caminho: o terminal esta na pasta errada.
+  Rode dir e veja se aparece backend. Se nao, abra a pasta certa.
